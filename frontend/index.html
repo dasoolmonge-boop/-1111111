@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Донер Доставка</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="logo-circle">D</div>
+        <div class="header-text">
+          <h1>Doner Express</h1>
+          <p>Быстрая доставка донеров</p>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="user-info" id="user-info"></section>
+
+        <section class="menu-section">
+          <h2>Меню</h2>
+          <div class="menu-grid" id="menu-list">
+            <!-- Карточки позиций добавляются из JS -->
+          </div>
+        </section>
+
+        <section class="cart-section">
+          <div class="cart-header">
+            <h2>Ваш заказ</h2>
+            <span class="cart-count" id="cart-count">0</span>
+          </div>
+          <div id="cart-items"></div>
+          <div class="cart-summary">
+            <div class="summary-row">
+              <span>Сумма</span>
+              <span id="cart-total">0 ₽</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="order-section">
+          <label class="field">
+            <span>Адрес доставки</span>
+            <textarea id="address" rows="2" placeholder="Улица, дом, подъезд, этаж, квартира"></textarea>
+          </label>
+          <label class="field">
+            <span>Комментарий к заказу</span>
+            <textarea id="comment" rows="2" placeholder="Например: без лука, позвонить при приезде"></textarea>
+          </label>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <button id="order-btn" class="order-btn" disabled>
+          Оформить заказ
+        </button>
+      </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+  </html>
+
